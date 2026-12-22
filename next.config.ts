@@ -1,5 +1,8 @@
 import type { NextConfig } from "next";
 
-const nextConfig: NextConfig = {};
+const nextConfig: NextConfig = {
+  // Serve images as-is, never through Vercel's image optimiser: compress them before adding them.
+  images: { unoptimized: true },
+};
 
 export default nextConfig;
